@@ -1,0 +1,1 @@
+Drone for Edu · โดรน DIY เพื่อสื่อการศึกษาทาง STEM · Development documentation. `TODO` and `not tested` fields indicate unfinished work. See [[Project-Overview]] for status and [[Repository-Links]] for source records.

@@ -1,0 +1,15 @@
+name : โดรน DIY เพื่อสื่อการศึกษาทาง STEM
+dont use table, plain text only
+done with the 3d model and soldering
+will use the betaflight and configuration there
+the current BoM include :
+-JHEMCU GHF722AIO-HD 40A AIO Flight Controller F722 FC Baro OSD BlackBox 4in1 ESC 2-6S Cinewhoop Drone
+-EMAX ECO Micro Series 1407 2~4S 2800KV 3300KV 4100KV Brushless Motor For FPV Racing RC Drone
+-DOGCOM Battery Lipo 4S 150C 1050mAh
+-3in Prop
+-FlySky i6X Radio Controller
+-FS-X14S Receiver
+
+deadline now in October 2569 (2026) 
+a few more additional points to make :
+-want to encourage forks and experimentation with the frame and the internals

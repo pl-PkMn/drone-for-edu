@@ -1,0 +1,15 @@
+* text=auto
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.csv text eol=lf
+# Preserve original CAD bytes, including line endings, for checksum comparison.
+*.step -text
+*.stp -text
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.3mf binary
+*.FCStd binary

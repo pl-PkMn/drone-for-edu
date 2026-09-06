@@ -1,0 +1,27 @@
+# Operating system and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary and office lock files
+~$*
+*.tmp
+*.bak
+*.FCStd1
+
+# Local secrets and private records
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+private/
+
+# Local Wiki checkout used by the publication guide
+wiki-checkout/
+
+# Keep CAD exports, slicer profiles, firmware records, and test logs trackable.
